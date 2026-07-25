@@ -1,0 +1,114 @@
+{
+  "analysis_date": "2026-03-22 14:17:16",
+  "total_stocks": 6,
+  "reports": [
+    {
+      "ticker": "AAPL",
+      "analysis_date": "2026-03-22 14:17:12",
+      "current_price": 247.99000549316406,
+      "price_change_percent": -6.83371691454413,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 276.1099853515625,
+        "low": 246.0,
+        "avg_volume": 41475925,
+        "volatility": 1.2949727045450126
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "analysis_date": "2026-03-22 14:17:12",
+      "current_price": 301.0,
+      "price_change_percent": -3.2996579123121372,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 319.29522413676915,
+        "low": 294.0799865722656,
+        "avg_volume": 29466011,
+        "volatility": 1.2892258121531588
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "analysis_date": "2026-03-22 14:17:13",
+      "current_price": 381.8699951171875,
+      "price_change_percent": -0.6762572099931141,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 413.04998779296875,
+        "low": 380.1199951171875,
+        "avg_volume": 33976493,
+        "volatility": 1.376495371944654
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "analysis_date": "2026-03-22 14:17:14",
+      "current_price": 205.3699951171875,
+      "price_change_percent": 0.048711863713823966,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 220.47000122070312,
+        "low": 202.47999572753906,
+        "avg_volume": 45931896,
+        "volatility": 1.6492183216845282
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "analysis_date": "2026-03-22 14:17:15",
+      "current_price": 367.9599914550781,
+      "price_change_percent": -7.9708866737105755,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 420.3399963378906,
+        "low": 364.4601135253906,
+        "avg_volume": 60071956,
+        "volatility": 2.0805845084265733
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "analysis_date": "2026-03-22 14:17:16",
+      "current_price": 172.6999969482422,
+      "price_change_percent": -9.835898802030663,
+      "period": "1mo",
+      "data_points": 20,
+      "date_range": {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      },
+      "statistics": {
+        "high": 197.61930319203404,
+        "low": 171.72500610351562,
+        "avg_volume": 198907674,
+        "volatility": 2.319276725925771
+      }
+    }
+  ]
+}

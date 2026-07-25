@@ -1,0 +1,19 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# 安装依赖
+RUN pip install yfinance pandas flask
+
+# 复制脚本
+COPY stock_analysis.py .
+COPY web_server.py .
+
+# 创建报告目录
+RUN mkdir -p reports
+
+# 暴露端口
+EXPOSE 5000
+
+# 启动 Web 服务器
+CMD ["python", "web_server.py"]
